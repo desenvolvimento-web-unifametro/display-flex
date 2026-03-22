@@ -1,0 +1,45 @@
+/* Resetar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Flex Box */
+.flex-container {
+    background-color:#b2e2f2;
+    width: 70%;
+    height: 500px;
+
+    /* aplicar o flex box */
+    display: flex; 
+
+    flex-wrap: wrap;
+
+    /* retirar o height */
+    /* gap: 10px;  */
+    /* column-gap: 20px; */
+    /* row-gap: 20px */
+}
+
+.flex-item {
+    width: 100px; 
+    height: 100px;
+}
+
+
+.primeiro {
+    background-color: #fabfb7;
+}
+
+.segundo {
+    background-color: #fdf9c4;
+}
+
+.terceiro {
+    background-color: #ffda9e;
+}
+
+.quarto {
+    background-color: #c5c6c8;
+}

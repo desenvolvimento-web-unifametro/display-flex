@@ -1,0 +1,43 @@
+/* Resetar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Flex Box */
+.flex-container {
+    background-color:#b2e2f2;
+    width: 800px;
+    height: 500px;
+
+    /* aplicar o flex box */
+    display: flex; 
+    /* flex-direction: column; */
+}
+
+
+.flex-item {
+    height: 100px;
+}
+
+/* padrao - order: 0; */
+.primeiro {
+    background-color: #fabfb7;
+    order: 1;
+}
+
+.segundo {
+    background-color: #fdf9c4;
+    order: 2;
+}
+
+.terceiro {
+    background-color: #ffda9e;
+    order: 3;
+}
+
+.quarto {
+    background-color: #c5c6c8;
+    order: 4;
+}

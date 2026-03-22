@@ -1,0 +1,46 @@
+/* Resetar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Flex Box */
+.flex-container {
+    background-color:#b2e2f2;
+    height: 500px;
+
+    /* aplicar o flex box */
+    display: flex; 
+}
+
+/* flex: grow shrink basis */
+.flex-item {
+    height: 100px;
+
+    /* grow 1 shrink 1 basis 0 */
+    /* flex: 1 1 0; */
+    /* abreviacao mais comum flex: 1; */
+    flex: 1;
+}
+
+
+.primeiro {
+    background-color: #fabfb7;
+
+    /* grow 2 shrink 1 basis 0 */
+    /* flex: 2 1 0; */
+    flex: 2;
+}
+
+.segundo {
+    background-color: #fdf9c4;
+}
+
+.terceiro {
+    background-color: #ffda9e;
+}
+
+.quarto {
+    background-color: #c5c6c8;
+}

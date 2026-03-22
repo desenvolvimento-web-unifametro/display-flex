@@ -1,0 +1,44 @@
+/* Resetar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Flex Box */
+.flex-container {
+    background-color:#b2e2f2;
+    width: 900px;
+    height: 200px;
+
+    /* aplicar o flex box */
+    display: flex; 
+    /* flex-direction: column; */
+}
+
+.flex-item {
+
+}
+
+.primeiro {
+    background-color: #fabfb7;
+}
+
+.segundo {
+    background-color: #fdf9c4;
+}
+
+.terceiro {
+    background-color: #ffda9e;
+}
+
+.quarto {
+    background-color: #c5c6c8;
+}
+
+.flex-container-span {
+    background-color: bisque;
+    display: flex;
+    width: 900px;
+    height: 300px;
+}

@@ -1,0 +1,54 @@
+/* Resetar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Flex Box */
+.flex-container {
+    background-color:#b2e2f2;
+    width: 900px;
+    height: 500px;
+
+    /* aplicar o flex box */
+    display: flex; 
+    /* flex-direction: column; */
+    /* flex-wrap: wrap; */
+
+    /* obs: height */
+    align-items: center; 
+    justify-content: space-between;
+}
+
+.flex-item {
+    /* Sem definir o tamanho é stretch - vai esticar obedecendo a direcao do eixo*/
+    /* mostrar sem o width */
+    /* mostrar que nao funciona com o flex-grow: 1 */
+    width: 100px; 
+    height: 100px;
+}
+
+
+.primeiro {
+    background-color: #fabfb7;
+}
+
+.segundo {
+    background-color: #fdf9c4;
+}
+
+.terceiro {
+    background-color: #ffda9e;
+}
+
+.quarto {
+    background-color: #c5c6c8;
+}
+
+.flex-container-direita {
+    display: flex;
+    border: 1px solid black;
+    width: 50%;
+    justify-content: flex-end;
+}

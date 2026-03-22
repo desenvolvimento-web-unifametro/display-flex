@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;     
+    align-content: center; 
+    
+    width: 600px;        
+    height: 500px;       
+    background-color: #b2e2f2;
+}
+
+.flex-item {
+    width: 250px;        
+    height: 100px;       
+    margin: 5px;
+}
+
+.primeiro { background-color: #fabfb7; }
+.segundo  { background-color: #fdf9c4; }
+.terceiro { background-color: #ffda9e; }
+.quarto   { background-color: #c5c6c8; }
